@@ -68,6 +68,7 @@ const SECONDARY_LINKS = [
 ] as const
 
 const SOCIAL_LINKS = [
+  { label: 'SSS', href: '/sss' },
   { label: 'Instagram', href: 'https://www.instagram.com/dersolabegitim/' },
   { label: 'TikTok', href: 'https://www.tiktok.com/@dersolabegitim' },
   { label: 'YouTube', href: 'https://www.youtube.com/channel/UC9YAcbRIPALgsMEjiORUEFQ' },

@@ -8,9 +8,12 @@ type Kayit = { yol: string; oncelik: number; siklik: MetadataRoute.Sitemap[numbe
 const SAYFALAR: Kayit[] = [
   { yol: '', oncelik: 1.0, siklik: 'weekly' },        // ana sayfa
   { yol: '/instructors', oncelik: 0.9, siklik: 'weekly' },
+  { yol: '/online-ozel-ders/yks', oncelik: 0.9, siklik: 'weekly' },
+  { yol: '/online-ozel-ders/kimya', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/kocluk', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/demo-ders', oncelik: 0.9, siklik: 'monthly' },
   { yol: '/basla', oncelik: 0.85, siklik: 'monthly' },
+  { yol: '/sss', oncelik: 0.85, siklik: 'monthly' },
   { yol: '/hesaplama', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/testler', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/testler/kimya', oncelik: 0.85, siklik: 'weekly' },

@@ -19,6 +19,9 @@
 - [Ücretsiz Tanışma Dersi](https://dersolab.com/demo-ders): Kart bilgisi gerektirmeyen ücretsiz bire bir tanışma dersi talep formu.
 - [Hedef Net ve Puan Simülatörü](https://dersolab.com/hesaplama): TYT, AYT ve LGS için hedef okul ve bölüm net hesaplama aracı.
 - [Onaylı Eğitmenler](https://dersolab.com/instructors): LGS, YKS ve okul sınavları için branş bazlı onaylı eğitmen listesi.
+- [YKS Online Özel Ders](https://dersolab.com/online-ozel-ders/yks): TYT ve AYT için aboneliksiz bire bir online özel ders, koçluk ve model karşılaştırması.
+- [Online Kimya Özel Ders](https://dersolab.com/online-ozel-ders/kimya): 9-12. sınıf, TYT ve AYT kimya özel dersi, KimyaLab deneyleri ve test desteği.
+- [Sık Sorulan Sorular](https://dersolab.com/sss): Yanmayan kredi sistemi, aboneliksiz yapı, tanışma dersi ve veli takibi hakkında net yanıtlar.
 - [Birebir Eğitim Koçluğu](https://dersolab.com/kocluk): Deneme net analizi, haftalık çalışma programı ve motivasyon takibi.
 - [DersoLab L.A.B. Ana Merkez](https://dersolab.com/lab): Tüm branşlardaki interaktif sanal deney ve simülasyon kataloğu.
 - [KimyaLab](https://dersolab.com/lab/kimya): 59 etkileşimli deney, 8 gösteri, 3D Bohr atom modeli ve titrasyon simülasyonları.
