@@ -1,0 +1,41 @@
+# DersoLab
+
+> LGS ve YKS hazırlığında zorunlu aylık abonelik olmadan, yanmayan kredi sistemiyle bire bir online özel ders, akademik koçluk, Türkiye Yüzyılı Maarif Modeli uyumlu 3D laboratuvar simülasyonları (L.A.B.) ve ücretsiz konu testleri sunan dijital eğitim platformu.
+
+## Temel Özellikler
+
+- **Zorunlu aylık abonelik yok:** Her ay otomatik ücret çekilen paketler yerine ihtiyaca göre ders kredisi alınır.
+- **Yanmayan ders kredisi:** Satın alınan ders kredileri dönem sonuna kadar silinmez ve tüm branşlarda esnek şekilde kullanılabilir.
+- **Ücretsiz 1'e 1 tanışma dersi:** Kart bilgisi ve üyelik gerektirmeden her öğrenciye bir kez ücretsiz seviye tespiti ve tanışma dersi sunulur.
+- **Onaylı branş eğitmenleri ve canlı ders:** Dersler onaylı eğitmenlerle Google Meet üzerinden bire bir canlı olarak işlenir.
+- **Veli takip hesabı:** Veliler bağlı öğrencinin ders programını, katılım durumunu ve kredi hareketlerini şeffaf şekilde takip edebilir.
+- **DersoLab L.A.B. (203 interaktif simülasyon):** MEB Türkiye Yüzyılı Maarif Modeli uyumlu, 5-12. sınıf öğrencileri için ücretsiz 60 FPS sanal deneyler, 3D modeller ve beceri temelli atölyeler.
+- **Ücretsiz sınav araçları:** YKS/LGS hedef net ve puan simülatörü ile sınıf/seviye bazlı Kimya testleri ve yazılı provaları.
+
+## Önemli Sayfalar
+
+- [Ana Sayfa](https://dersolab.com/): Platform özeti, çalışma modeli ve öne çıkan özellikler.
+- [Hızlı Başlangıç](https://dersolab.com/basla): Sosyal medya ve ziyaretçiler için ücretsiz tanışma dersi, net simülatörü ve L.A.B. bağlantıları.
+- [Ücretsiz Tanışma Dersi](https://dersolab.com/demo-ders): Kart bilgisi gerektirmeyen ücretsiz bire bir tanışma dersi talep formu.
+- [Hedef Net ve Puan Simülatörü](https://dersolab.com/hesaplama): TYT, AYT ve LGS için hedef okul ve bölüm net hesaplama aracı.
+- [Onaylı Eğitmenler](https://dersolab.com/instructors): LGS, YKS ve okul sınavları için branş bazlı onaylı eğitmen listesi.
+- [Birebir Eğitim Koçluğu](https://dersolab.com/kocluk): Deneme net analizi, haftalık çalışma programı ve motivasyon takibi.
+- [DersoLab L.A.B. Ana Merkez](https://dersolab.com/lab): Tüm branşlardaki interaktif sanal deney ve simülasyon kataloğu.
+- [KimyaLab](https://dersolab.com/lab/kimya): 59 etkileşimli deney, 8 gösteri, 3D Bohr atom modeli ve titrasyon simülasyonları.
+- [FizikLab](https://dersolab.com/lab/fizik): Mekanik, elektrik, optik ve dalgalar için interaktif fizik simülasyonları.
+- [BiyolojiLab](https://dersolab.com/lab/biyoloji): Hücre, genetik ve sistemler üzerine görsel biyoloji atölyeleri.
+- [MatematikLab](https://dersolab.com/lab/matematik): Fonksiyonlar, geometri ve problem kavramları için interaktif araçlar.
+- [TürkçeLab](https://dersolab.com/lab/turkce): Dil bilgisi, yazım-noktalama ve anlam bilgisi uygulamaları.
+- [SosyalLab](https://dersolab.com/lab/sosyal): Tarih ve coğrafya harita/zaman çizelgesi simülasyonları.
+- [İngilizceLab](https://dersolab.com/lab/ingilizce): Kelime, dil bilgisi ve okuma pratiği etkinlikleri.
+- [Ücretsiz Testler](https://dersolab.com/testler): Sınav ve okul müfredatına uyumlu konu tarama ve deneme testleri.
+- [Kimya Testleri](https://dersolab.com/testler/kimya): 9-12. sınıf, TYT, AYT ve Maarif yazılı provaları (kolay, orta, zor seviyeler).
+- [Hakkımızda](https://dersolab.com/hakkimizda): DersoLab'ın misyonu ve eğitim yaklaşımı.
+- [İletişim ve Destek](https://dersolab.com/contact): Öğrenci, veli ve eğitmen destek kanalları ve çalışma saatleri.
+
+## İletişim ve Resmi Kanallar
+
+- **E-posta:** destek@dersolab.com
+- **Instagram:** https://www.instagram.com/dersolabegitim/
+- **TikTok:** https://www.tiktok.com/@dersolabegitim
+- **YouTube:** https://www.youtube.com/channel/UC9YAcbRIPALgsMEjiORUEFQ

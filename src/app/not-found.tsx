@@ -3,7 +3,7 @@ import Image from 'next/image'
 import { Home, LogIn, Sparkles, Compass } from 'lucide-react'
 
 export const metadata = {
-  title: 'Sayfa Bulunamadı — DersoLab',
+  title: 'Sayfa Bulunamadı',
   description: 'Aradığınız sayfa taşınmış veya silinmiş olabilir.',
 }
 

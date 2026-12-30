@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { ALL_KIMYA_TESTS } from '@/data/tests/kimya'
 
 const TABAN = process.env.NEXT_PUBLIC_APP_URL ?? 'https://dersolab.com'
 
@@ -9,7 +10,10 @@ const SAYFALAR: Kayit[] = [
   { yol: '/instructors', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/kocluk', oncelik: 0.9, siklik: 'weekly' },
   { yol: '/demo-ders', oncelik: 0.9, siklik: 'monthly' },
+  { yol: '/basla', oncelik: 0.85, siklik: 'monthly' },
   { yol: '/hesaplama', oncelik: 0.9, siklik: 'weekly' },
+  { yol: '/testler', oncelik: 0.9, siklik: 'weekly' },
+  { yol: '/testler/kimya', oncelik: 0.85, siklik: 'weekly' },
   { yol: '/lab', oncelik: 0.85, siklik: 'weekly' },
   { yol: '/lab/matematik', oncelik: 0.75, siklik: 'monthly' },
   { yol: '/lab/fizik', oncelik: 0.75, siklik: 'monthly' },
@@ -27,10 +31,19 @@ const SAYFALAR: Kayit[] = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const simdi = new Date()
-  return SAYFALAR.map((s) => ({
+  const statik: MetadataRoute.Sitemap = SAYFALAR.map((s) => ({
     url: `${TABAN}${s.yol}`,
     lastModified: simdi,
     changeFrequency: s.siklik,
     priority: s.oncelik,
   }))
+
+  const kimyaTestleri: MetadataRoute.Sitemap = ALL_KIMYA_TESTS.map((t) => ({
+    url: `${TABAN}/testler/kimya/${t.slug}`,
+    lastModified: simdi,
+    changeFrequency: 'monthly',
+    priority: t.format === 'deneme' ? 0.8 : 0.7,
+  }))
+
+  return [...statik, ...kimyaTestleri]
 }

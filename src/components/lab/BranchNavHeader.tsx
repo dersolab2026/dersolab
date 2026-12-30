@@ -18,6 +18,7 @@ import {
   Maximize2,
   Minimize2,
   Tv,
+  FileCheck2,
 } from 'lucide-react'
 import { isSoundMuted, toggleSound, playClickSound } from '@/lib/soundFx'
 
@@ -201,8 +202,17 @@ export function BranchNavHeader({ currentBranch }: BranchNavHeaderProps) {
             })}
           </nav>
 
-          {/* Presentation Mode / Akıllı Tahta, Sound Toggle & Panelime Dön */}
+          {/* Presentation Mode / Akıllı Tahta, Testler, Sound Toggle & Panelime Dön */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <Link
+              href={currentBranch === 'kimya' ? '/testler/kimya' : '/testler'}
+              title="Kimya Konu Testleri & Deneme Merkezi"
+              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-[11px] font-bold text-emerald-300 transition-colors whitespace-nowrap"
+            >
+              <FileCheck2 className="w-3.5 h-3.5" />
+              <span>Testler</span>
+            </Link>
+
             {/* Akıllı Tahta / Sınıf Sunum Modu */}
             <button
               type="button"
